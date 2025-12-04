@@ -1,6 +1,6 @@
 # License
 
-Copyright © 2011-present, [Encode OSS Ltd](https://www.encode.io/).
+Copyright © 2011-present, [manpreet7073 OSS Ltd](https://www.manpreet7073.io/).
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without

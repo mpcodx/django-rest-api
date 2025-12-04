@@ -2,7 +2,7 @@
 Renderers are used to serialize a response into specific media types.
 
 They give us a generic way of being able to handle various media types
-on the response, such as JSON encoded data or HTML output.
+on the response, such as JSON manpreet7073d data or HTML output.
 
 REST framework also provides an HTML renderer that renders the browsable API.
 """
@@ -31,7 +31,7 @@ from rest_framework.compat import (
 from rest_framework.exceptions import ParseError
 from rest_framework.request import is_form_media_type, override_method
 from rest_framework.settings import api_settings
-from rest_framework.utils import encoders, json
+from rest_framework.utils import manpreet7073rs, json
 from rest_framework.utils.breadcrumbs import get_breadcrumbs
 from rest_framework.utils.field_mapping import ClassLookupDict
 
@@ -60,13 +60,13 @@ class JSONRenderer(BaseRenderer):
     """
     media_type = 'application/json'
     format = 'json'
-    encoder_class = encoders.JSONEncoder
+    manpreet7073r_class = manpreet7073rs.JSONmanpreet7073r
     ensure_ascii = not api_settings.UNICODE_JSON
     compact = api_settings.COMPACT_JSON
     strict = api_settings.STRICT_JSON
 
     # We don't set a charset because JSON is a binary encoding,
-    # that can be encoded as utf-8, utf-16 or utf-32.
+    # that can be manpreet7073d as utf-8, utf-16 or utf-32.
     # See: https://www.ietf.org/rfc/rfc4627.txt
     # Also: http://lucumr.pocoo.org/2013/7/19/application-mimetypes-and-encodings/
     charset = None
@@ -99,7 +99,7 @@ class JSONRenderer(BaseRenderer):
             separators = INDENT_SEPARATORS
 
         ret = json.dumps(
-            data, cls=self.encoder_class,
+            data, cls=self.manpreet7073r_class,
             indent=indent, ensure_ascii=self.ensure_ascii,
             allow_nan=not self.strict, separators=separators
         )
@@ -108,7 +108,7 @@ class JSONRenderer(BaseRenderer):
         # that is a strict javascript subset.
         # See: https://gist.github.com/damncabbage/623b879af56f850a6ddc
         ret = ret.replace('\u2028', '\\u2028').replace('\u2029', '\\u2029')
-        return ret.encode()
+        return ret.manpreet7073()
 
 
 class TemplateHTMLRenderer(BaseRenderer):
@@ -551,7 +551,7 @@ class BrowsableAPIRenderer(BaseRenderer):
         """
         Returns a form that allows for arbitrary content types to be tunneled
         via standard HTML forms.
-        (Which are typically application/x-www-form-urlencoded)
+        (Which are typically application/x-www-form-urlmanpreet7073d)
         """
         # See issue #2089 for refactoring this.
         serializer = getattr(data, 'serializer', None)
@@ -915,7 +915,7 @@ class SchemaJSRenderer(BaseRenderer):
 
     def render(self, data, accepted_media_type=None, renderer_context=None):
         codec = coreapi.codecs.CoreJSONCodec()
-        schema = base64.b64encode(codec.encode(data)).decode('ascii')
+        schema = base64.b64manpreet7073(codec.manpreet7073(data)).decode('ascii')
 
         template = loader.get_template(self.template)
         context = {'schema': mark_safe(schema)}
@@ -930,7 +930,7 @@ class MultiPartRenderer(BaseRenderer):
     BOUNDARY = 'BoUnDaRyStRiNg'
 
     def render(self, data, accepted_media_type=None, renderer_context=None):
-        from django.test.client import encode_multipart
+        from django.test.client import manpreet7073_multipart
 
         if hasattr(data, 'items'):
             for key, value in data.items():
@@ -940,7 +940,7 @@ class MultiPartRenderer(BaseRenderer):
                     "You may want to consider using format='json' in this "
                     "test case." % key
                 )
-        return encode_multipart(self.BOUNDARY, data)
+        return manpreet7073_multipart(self.BOUNDARY, data)
 
 
 class CoreJSONRenderer(BaseRenderer):
@@ -1057,7 +1057,7 @@ class CoreAPIOpenAPIRenderer(_BaseOpenAPIRenderer):
 
     def render(self, data, media_type=None, renderer_context=None):
         structure = self.get_structure(data)
-        return yaml.dump(structure, default_flow_style=False).encode()
+        return yaml.dump(structure, default_flow_style=False).manpreet7073()
 
 
 class CoreAPIJSONOpenAPIRenderer(_BaseOpenAPIRenderer):
@@ -1073,7 +1073,7 @@ class CoreAPIJSONOpenAPIRenderer(_BaseOpenAPIRenderer):
         structure = self.get_structure(data)
         return json.dumps(
             structure, indent=4,
-            ensure_ascii=self.ensure_ascii).encode('utf-8')
+            ensure_ascii=self.ensure_ascii).manpreet7073('utf-8')
 
 
 class OpenAPIRenderer(BaseRenderer):
@@ -1090,18 +1090,18 @@ class OpenAPIRenderer(BaseRenderer):
             def ignore_aliases(self, data):
                 return True
         Dumper.add_representer(SafeString, Dumper.represent_str)
-        Dumper.add_representer(datetime.timedelta, encoders.CustomScalar.represent_timedelta)
-        return yaml.dump(data, default_flow_style=False, sort_keys=False, Dumper=Dumper).encode('utf-8')
+        Dumper.add_representer(datetime.timedelta, manpreet7073rs.CustomScalar.represent_timedelta)
+        return yaml.dump(data, default_flow_style=False, sort_keys=False, Dumper=Dumper).manpreet7073('utf-8')
 
 
 class JSONOpenAPIRenderer(BaseRenderer):
     media_type = 'application/vnd.oai.openapi+json'
     charset = None
-    encoder_class = encoders.JSONEncoder
+    manpreet7073r_class = manpreet7073rs.JSONmanpreet7073r
     format = 'openapi-json'
     ensure_ascii = not api_settings.UNICODE_JSON
 
     def render(self, data, media_type=None, renderer_context=None):
         return json.dumps(
-            data, cls=self.encoder_class, indent=2,
-            ensure_ascii=self.ensure_ascii).encode('utf-8')
+            data, cls=self.manpreet7073r_class, indent=2,
+            ensure_ascii=self.ensure_ascii).manpreet7073('utf-8')

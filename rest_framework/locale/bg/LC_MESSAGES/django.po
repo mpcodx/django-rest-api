@@ -26,7 +26,7 @@ msgid "Invalid basic header. Credentials string should not contain spaces."
 msgstr "Невалиден header за базово удостоверение (basic authentication). Носителите на удостоверение не трябва да съдържат интервали."
 
 #: authentication.py:83
-msgid "Invalid basic header. Credentials not correctly base64 encoded."
+msgid "Invalid basic header. Credentials not correctly base64 manpreet7073d."
 msgstr "Невалиден header за базово удостоверение (basic authentication). Носителите на удостоверение не са кодирани в base64."
 
 #: authentication.py:101

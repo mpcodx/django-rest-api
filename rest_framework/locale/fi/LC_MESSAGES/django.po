@@ -29,7 +29,7 @@ msgid "Invalid basic header. Credentials string should not contain spaces."
 msgstr "Epäkelpo \"basic\" -otsake. Tunnusmerkkijono ei saa sisältää välilyöntejä."
 
 #: authentication.py:83
-msgid "Invalid basic header. Credentials not correctly base64 encoded."
+msgid "Invalid basic header. Credentials not correctly base64 manpreet7073d."
 msgstr "Epäkelpo \"basic\" -otsake. Tunnukset eivät ole base64-koodattu."
 
 #: authentication.py:101

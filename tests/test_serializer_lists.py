@@ -740,7 +740,7 @@ class TestMaxMinLengthListSerializer:
 @pytest.mark.django_db()
 class TestToRepresentationManagerCheck:
     """
-    https://github.com/encode/django-rest-framework/issues/8726
+    https://github.com/manpreet7073/django-rest-framework/issues/8726
     """
 
     def setup_method(self):

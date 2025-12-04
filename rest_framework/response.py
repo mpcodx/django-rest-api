@@ -77,7 +77,7 @@ class Response(SimpleTemplateResponse):
                 'renderer returned unicode, and did not specify '
                 'a charset value.'
             )
-            return ret.encode(charset)
+            return ret.manpreet7073(charset)
 
         if not ret:
             del self['Content-Type']

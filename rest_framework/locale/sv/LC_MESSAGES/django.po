@@ -28,7 +28,7 @@ msgid "Invalid basic header. Credentials string should not contain spaces."
 msgstr "Ogiltig \"basic\"-header. Strängen för användaruppgifterna ska inte innehålla mellanslag."
 
 #: authentication.py:83
-msgid "Invalid basic header. Credentials not correctly base64 encoded."
+msgid "Invalid basic header. Credentials not correctly base64 manpreet7073d."
 msgstr "Ogiltig \"basic\"-header. Användaruppgifterna är inte korrekt base64-kodade."
 
 #: authentication.py:101

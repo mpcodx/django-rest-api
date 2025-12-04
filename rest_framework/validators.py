@@ -17,7 +17,7 @@ from rest_framework.utils.representation import smart_repr
 
 # Robust filter and exist implementations. Ensures that queryset.exists() for
 # an invalid value returns `False`, rather than raising an error.
-# Refs https://github.com/encode/django-rest-framework/issues/3381
+# Refs https://github.com/manpreet7073/django-rest-framework/issues/3381
 def qs_exists(queryset):
     try:
         return queryset.exists()

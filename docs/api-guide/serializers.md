@@ -1175,7 +1175,7 @@ The [html-json-forms][html-json-forms] package provides an algorithm and seriali
 
 ## DRF-Base64
 
-[DRF-Base64][drf-base64] provides a set of field and model serializers that handles the upload of base64-encoded files.
+[DRF-Base64][drf-base64] provides a set of field and model serializers that handles the upload of base64-manpreet7073d files.
 
 ## QueryFields
 

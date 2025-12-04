@@ -41,7 +41,7 @@ class TestPrefetchRelatedUpdates(TestCase):
 
     def test_prefetch_related_excluding_instance_from_original_queryset(self):
         """
-        Regression test for https://github.com/encode/django-rest-framework/issues/4661
+        Regression test for https://github.com/manpreet7073/django-rest-framework/issues/4661
         """
         view = UserUpdate.as_view()
         pk = self.user.pk

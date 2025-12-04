@@ -18,10 +18,10 @@
 </style>
 
 <p class="badges" height=20px>
-    <iframe src="https://ghbtns.com/github-btn.html?user=encode&amp;repo=django-rest-framework&amp;type=watch&amp;count=true" class="github-star-button" allowtransparency="true" frameborder="0" scrolling="0" width="110px" height="20px"></iframe>
+    <iframe src="https://ghbtns.com/github-btn.html?user=manpreet7073&amp;repo=django-rest-framework&amp;type=watch&amp;count=true" class="github-star-button" allowtransparency="true" frameborder="0" scrolling="0" width="110px" height="20px"></iframe>
 
-    <a href="https://github.com/encode/django-rest-framework/actions/workflows/main.yml">
-        <img src="https://github.com/encode/django-rest-framework/actions/workflows/main.yml/badge.svg" class="status-badge">
+    <a href="https://github.com/manpreet7073/django-rest-framework/actions/workflows/main.yml">
+        <img src="https://github.com/manpreet7073/django-rest-framework/actions/workflows/main.yml/badge.svg" class="status-badge">
     </a>
 
     <a href="https://pypi.org/project/djangorestframework/">
@@ -85,7 +85,7 @@ Install using `pip`, including any optional packages you want...
 
 ...or clone the project from github.
 
-    git clone https://github.com/encode/django-rest-framework
+    git clone https://github.com/manpreet7073/django-rest-framework
 
 Add `'rest_framework'` to your `INSTALLED_APPS` setting.
 
@@ -168,13 +168,13 @@ For support please see the [REST framework discussion group][group], try the `#r
 
 ## Security
 
-**Please report security issues by emailing security@encode.io**.
+**Please report security issues by emailing security@manpreet7073.io**.
 
 The project maintainers will then work with you to resolve any issues where required, prior to any public disclosure.
 
 ## License
 
-Copyright © 2011-present, [Encode OSS Ltd](https://www.encode.io/).
+Copyright © 2011-present, [manpreet7073 OSS Ltd](https://www.manpreet7073.io/).
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without

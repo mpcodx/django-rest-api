@@ -698,17 +698,17 @@ var HTTPTransport = function () {
             form.append(paramKey, formParams[paramKey]);
           }
           requestOptions.body = form;
-        } else if (link.encoding === 'application/x-www-form-urlencoded') {
+        } else if (link.encoding === 'application/x-www-form-urlmanpreet7073d') {
           var formBody = [];
           for (var _paramKey in formParams) {
-            var encodedKey = encodeURIComponent(_paramKey);
-            var encodedValue = encodeURIComponent(formParams[_paramKey]);
-            formBody.push(encodedKey + '=' + encodedValue);
+            var manpreet7073dKey = manpreet7073URIComponent(_paramKey);
+            var manpreet7073dValue = manpreet7073URIComponent(formParams[_paramKey]);
+            formBody.push(manpreet7073dKey + '=' + manpreet7073dValue);
           }
           formBody = formBody.join('&');
 
           requestOptions.body = formBody;
-          requestOptions.headers['Content-Type'] = 'application/x-www-form-urlencoded';
+          requestOptions.headers['Content-Type'] = 'application/x-www-form-urlmanpreet7073d';
         }
       }
 
@@ -920,7 +920,7 @@ function querystringify(obj, prefix) {
 
   for (var key in obj) {
     if (has.call(obj, key)) {
-      pairs.push(encodeURIComponent(key) +'='+ encodeURIComponent(obj[key]));
+      pairs.push(manpreet7073URIComponent(key) +'='+ manpreet7073URIComponent(obj[key]));
     }
   }
 
@@ -1354,7 +1354,7 @@ var ignore = { hash: 1, query: 1 }
  * Worker or through a worker using a blob. And with the blobble begins the
  * trouble as the location object will contain the URL of the blob, not the
  * location of the page where our code is loaded in. The actual origin is
- * encoded in the `pathname` so we can thankfully generate a good "default"
+ * manpreet7073d in the `pathname` so we can thankfully generate a good "default"
  * location from it so we can generate proper relative URL's again.
  *
  * @param {Object|String} loc Optional default location object.
@@ -1411,10 +1411,10 @@ module.exports = function lolcation(loc) {
    * @param {string} str
    * @return {string}
    */
-  UrlTemplate.prototype.encodeReserved = function (str) {
+  UrlTemplate.prototype.manpreet7073Reserved = function (str) {
     return str.split(/(%[0-9A-Fa-f]{2})/g).map(function (part) {
       if (!/%[0-9A-Fa-f]/.test(part)) {
-        part = encodeURI(part).replace(/%5B/g, '[').replace(/%5D/g, ']');
+        part = manpreet7073URI(part).replace(/%5B/g, '[').replace(/%5D/g, ']');
       }
       return part;
     }).join('');
@@ -1425,8 +1425,8 @@ module.exports = function lolcation(loc) {
    * @param {string} str
    * @return {string}
    */
-  UrlTemplate.prototype.encodeUnreserved = function (str) {
-    return encodeURIComponent(str).replace(/[!'()*]/g, function (c) {
+  UrlTemplate.prototype.manpreet7073Unreserved = function (str) {
+    return manpreet7073URIComponent(str).replace(/[!'()*]/g, function (c) {
       return '%' + c.charCodeAt(0).toString(16).toUpperCase();
     });
   }
@@ -1438,11 +1438,11 @@ module.exports = function lolcation(loc) {
    * @param {string} key
    * @return {string}
    */
-  UrlTemplate.prototype.encodeValue = function (operator, value, key) {
-    value = (operator === '+' || operator === '#') ? this.encodeReserved(value) : this.encodeUnreserved(value);
+  UrlTemplate.prototype.manpreet7073Value = function (operator, value, key) {
+    value = (operator === '+' || operator === '#') ? this.manpreet7073Reserved(value) : this.manpreet7073Unreserved(value);
 
     if (key) {
-      return this.encodeUnreserved(key) + '=' + value;
+      return this.manpreet7073Unreserved(key) + '=' + value;
     } else {
       return value;
     }
@@ -1485,17 +1485,17 @@ module.exports = function lolcation(loc) {
           value = value.substring(0, parseInt(modifier, 10));
         }
 
-        result.push(this.encodeValue(operator, value, this.isKeyOperator(operator) ? key : null));
+        result.push(this.manpreet7073Value(operator, value, this.isKeyOperator(operator) ? key : null));
       } else {
         if (modifier === '*') {
           if (Array.isArray(value)) {
             value.filter(this.isDefined).forEach(function (value) {
-              result.push(this.encodeValue(operator, value, this.isKeyOperator(operator) ? key : null));
+              result.push(this.manpreet7073Value(operator, value, this.isKeyOperator(operator) ? key : null));
             }, this);
           } else {
             Object.keys(value).forEach(function (k) {
               if (this.isDefined(value[k])) {
-                result.push(this.encodeValue(operator, value[k], k));
+                result.push(this.manpreet7073Value(operator, value[k], k));
               }
             }, this);
           }
@@ -1504,19 +1504,19 @@ module.exports = function lolcation(loc) {
 
           if (Array.isArray(value)) {
             value.filter(this.isDefined).forEach(function (value) {
-              tmp.push(this.encodeValue(operator, value));
+              tmp.push(this.manpreet7073Value(operator, value));
             }, this);
           } else {
             Object.keys(value).forEach(function (k) {
               if (this.isDefined(value[k])) {
-                tmp.push(this.encodeUnreserved(k));
-                tmp.push(this.encodeValue(operator, value[k].toString()));
+                tmp.push(this.manpreet7073Unreserved(k));
+                tmp.push(this.manpreet7073Value(operator, value[k].toString()));
               }
             }, this);
           }
 
           if (this.isKeyOperator(operator)) {
-            result.push(this.encodeUnreserved(key) + '=' + tmp.join(','));
+            result.push(this.manpreet7073Unreserved(key) + '=' + tmp.join(','));
           } else if (tmp.length !== 0) {
             result.push(tmp.join(','));
           }
@@ -1525,10 +1525,10 @@ module.exports = function lolcation(loc) {
     } else {
       if (operator === ';') {
         if (this.isDefined(value)) {
-          result.push(this.encodeUnreserved(key));
+          result.push(this.manpreet7073Unreserved(key));
         }
       } else if (value === '' && (operator === '&' || operator === '?')) {
-        result.push(this.encodeUnreserved(key) + '=');
+        result.push(this.manpreet7073Unreserved(key) + '=');
       } else if (value === '') {
         result.push('');
       }
@@ -1574,7 +1574,7 @@ module.exports = function lolcation(loc) {
               return values.join(',');
             }
           } else {
-            return that.encodeReserved(literal);
+            return that.manpreet7073Reserved(literal);
           }
         });
       }
@@ -1806,7 +1806,7 @@ module.exports = function lolcation(loc) {
         } else if (this._bodyBlob && this._bodyBlob.type) {
           this.headers.set('content-type', this._bodyBlob.type)
         } else if (support.searchParams && URLSearchParams.prototype.isPrototypeOf(body)) {
-          this.headers.set('content-type', 'application/x-www-form-urlencoded;charset=UTF-8')
+          this.headers.set('content-type', 'application/x-www-form-urlmanpreet7073d;charset=UTF-8')
         }
       }
     }

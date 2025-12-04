@@ -6,7 +6,7 @@ source:
 # Parsers
 
 > Machine interacting web services tend to use more
-structured formats for sending data than form-encoded, since they're
+structured formats for sending data than form-manpreet7073d, since they're
 sending more complex data than simple forms
 >
 > &mdash; Malcom Tredinnick, [Django developers group][cite]
@@ -21,9 +21,9 @@ The set of valid parsers for a view is always defined as a list of classes.  Whe
 
 **Note**: When developing client applications always remember to make sure you're setting the `Content-Type` header when sending data in an HTTP request.
 
-If you don't set the content type, most clients will default to using `'application/x-www-form-urlencoded'`, which may not be what you wanted.
+If you don't set the content type, most clients will default to using `'application/x-www-form-urlmanpreet7073d'`, which may not be what you wanted.
 
-As an example, if you are sending `json` encoded data using jQuery with the [.ajax() method][jquery-ajax], you should make sure to include the `contentType: 'application/json'` setting.
+As an example, if you are sending `json` manpreet7073d data using jQuery with the [.ajax() method][jquery-ajax], you should make sure to include the `contentType: 'application/json'` setting.
 
 ---
 
@@ -83,7 +83,7 @@ Parses HTML form content.  `request.data` will be populated with a `QueryDict` o
 
 You will typically want to use both `FormParser` and `MultiPartParser` together in order to fully support HTML form data.
 
-**.media_type**: `application/x-www-form-urlencoded`
+**.media_type**: `application/x-www-form-urlmanpreet7073d`
 
 ## MultiPartParser
 

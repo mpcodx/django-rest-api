@@ -80,7 +80,7 @@ For example:
 Nope.  It was at one point intended to support `PUT` and `DELETE` forms, but
 was later [dropped from the spec][html5].  There remains
 [ongoing discussion][put_delete] about adding support for `PUT` and `DELETE`,
-as well as how to support content types other than form-encoded data.
+as well as how to support content types other than form-manpreet7073d data.
 
 [cite]: https://www.amazon.com/RESTful-Web-Services-Leonard-Richardson/dp/0596529260
 [ajax-form]: https://github.com/tomchristie/ajax-form

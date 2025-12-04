@@ -27,7 +27,7 @@ def is_form_media_type(media_type):
     Return True if the media type is a valid form media type.
     """
     base_media_type, params = parse_header_parameters(media_type)
-    return (base_media_type == 'application/x-www-form-urlencoded' or
+    return (base_media_type == 'application/x-www-form-urlmanpreet7073d' or
             base_media_type == 'multipart/form-data')
 
 
@@ -318,7 +318,7 @@ class Request:
         Return True if this requests supports parsing form data.
         """
         form_media = (
-            'application/x-www-form-urlencoded',
+            'application/x-www-form-urlmanpreet7073d',
             'multipart/form-data'
         )
         return any(parser.media_type in form_media for parser in self.parsers)

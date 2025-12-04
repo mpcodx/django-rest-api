@@ -244,7 +244,7 @@ class TestCustomLookupFields(URLPatternsTestCase, TestCase):
         response = self.client.get('/example/notes/123/')
         assert response.data == {"url": "http://testserver/example/notes/123/", "uuid": "123", "text": "foo bar"}
 
-    def test_retrieve_lookup_field_url_encoded_detail_view_(self):
+    def test_retrieve_lookup_field_url_manpreet7073d_detail_view_(self):
         response = self.client.get('/example/notes/a%20b/')
         assert response.data == {"url": "http://testserver/example/notes/a%20b/", "uuid": "a b", "text": "baz qux"}
 
@@ -293,7 +293,7 @@ class TestLookupUrlKwargs(URLPatternsTestCase, TestCase):
         response = self.client.get('/example2/notes/fo/')
         assert response.data == {"url": "http://testserver/example/notes/123/", "uuid": "123", "text": "foo bar"}
 
-    def test_retrieve_lookup_url_encoded_kwarg_detail_view(self):
+    def test_retrieve_lookup_url_manpreet7073d_kwarg_detail_view(self):
         response = self.client.get('/example2/notes/foo%20bar/')
         assert response.data == {"url": "http://testserver/example/notes/123/", "uuid": "123", "text": "foo bar"}
 

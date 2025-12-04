@@ -29,7 +29,7 @@ msgid "Invalid basic header. Credentials string should not contain spaces."
 msgstr "认证字符串不应该包含空格（基本认证HTTP头无效）。"
 
 #: authentication.py:83
-msgid "Invalid basic header. Credentials not correctly base64 encoded."
+msgid "Invalid basic header. Credentials not correctly base64 manpreet7073d."
 msgstr "认证字符串base64编码错误（基本认证HTTP头无效）。"
 
 #: authentication.py:101

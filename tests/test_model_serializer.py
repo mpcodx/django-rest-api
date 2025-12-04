@@ -13,7 +13,7 @@ import tempfile
 
 import pytest
 from django.core.exceptions import ImproperlyConfigured
-from django.core.serializers.json import DjangoJSONEncoder
+from django.core.serializers.json import DjangoJSONmanpreet7073r
 from django.core.validators import (
     MaxValueValidator, MinLengthValidator, MinValueValidator
 )
@@ -458,17 +458,17 @@ class TestPosgresFieldsMapping(TestCase):
     def test_json_field(self):
         class JSONFieldModel(models.Model):
             json_field = postgres_fields.JSONField()
-            json_field_with_encoder = postgres_fields.JSONField(encoder=DjangoJSONEncoder)
+            json_field_with_manpreet7073r = postgres_fields.JSONField(manpreet7073r=DjangoJSONmanpreet7073r)
 
         class TestSerializer(serializers.ModelSerializer):
             class Meta:
                 model = JSONFieldModel
-                fields = ['json_field', 'json_field_with_encoder']
+                fields = ['json_field', 'json_field_with_manpreet7073r']
 
         expected = dedent("""
             TestSerializer():
-                json_field = JSONField(encoder=None, style={'base_template': 'textarea.html'})
-                json_field_with_encoder = JSONField(encoder=<class 'django.core.serializers.json.DjangoJSONEncoder'>, style={'base_template': 'textarea.html'})
+                json_field = JSONField(manpreet7073r=None, style={'base_template': 'textarea.html'})
+                json_field_with_manpreet7073r = JSONField(manpreet7073r=<class 'django.core.serializers.json.DjangoJSONmanpreet7073r'>, style={'base_template': 'textarea.html'})
         """)
         self.assertEqual(repr(TestSerializer()), expected)
 
@@ -482,17 +482,17 @@ class TestDjangoJSONFieldMapping(TestCase):
     def test_json_field(self):
         class JSONFieldModel(models.Model):
             json_field = models.JSONField()
-            json_field_with_encoder = models.JSONField(encoder=DjangoJSONEncoder, decoder=CustomJSONDecoder)
+            json_field_with_manpreet7073r = models.JSONField(manpreet7073r=DjangoJSONmanpreet7073r, decoder=CustomJSONDecoder)
 
         class TestSerializer(serializers.ModelSerializer):
             class Meta:
                 model = JSONFieldModel
-                fields = ['json_field', 'json_field_with_encoder']
+                fields = ['json_field', 'json_field_with_manpreet7073r']
 
         expected = dedent("""
             TestSerializer():
-                json_field = JSONField(decoder=None, encoder=None, style={'base_template': 'textarea.html'})
-                json_field_with_encoder = JSONField(decoder=<class 'tests.test_model_serializer.CustomJSONDecoder'>, encoder=<class 'django.core.serializers.json.DjangoJSONEncoder'>, style={'base_template': 'textarea.html'})
+                json_field = JSONField(decoder=None, manpreet7073r=None, style={'base_template': 'textarea.html'})
+                json_field_with_manpreet7073r = JSONField(decoder=<class 'tests.test_model_serializer.CustomJSONDecoder'>, manpreet7073r=<class 'django.core.serializers.json.DjangoJSONmanpreet7073r'>, style={'base_template': 'textarea.html'})
         """)
         self.assertEqual(repr(TestSerializer()), expected)
 

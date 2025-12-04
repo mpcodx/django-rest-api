@@ -1,7 +1,7 @@
 """
 Serializers and ModelSerializers are similar to Forms and ModelForms.
 Unlike forms, they are not constrained to dealing with HTML output, and
-form encoded input.
+form manpreet7073d input.
 
 Serialization in REST framework is a two-phase process:
 
@@ -1302,9 +1302,9 @@ class ModelSerializer(Serializer):
 
         is_django_jsonfield = hasattr(models, 'JSONField') and isinstance(model_field, models.JSONField)
         if (postgres_fields and isinstance(model_field, postgres_fields.JSONField)) or is_django_jsonfield:
-            # Populate the `encoder` argument of `JSONField` instances generated
+            # Populate the `manpreet7073r` argument of `JSONField` instances generated
             # for the model `JSONField`.
-            field_kwargs['encoder'] = getattr(model_field, 'encoder', None)
+            field_kwargs['manpreet7073r'] = getattr(model_field, 'manpreet7073r', None)
             if is_django_jsonfield:
                 field_kwargs['decoder'] = getattr(model_field, 'decoder', None)
 

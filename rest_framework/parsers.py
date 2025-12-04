@@ -2,7 +2,7 @@
 Parsers are used to parse the content of incoming HTTP requests.
 
 They give us a generic way of being able to handle various media types
-on the request, such as form content or json encoded data.
+on the request, such as form content or json manpreet7073d data.
 """
 
 import codecs
@@ -72,11 +72,11 @@ class FormParser(BaseParser):
     """
     Parser for form data.
     """
-    media_type = 'application/x-www-form-urlencoded'
+    media_type = 'application/x-www-form-urlmanpreet7073d'
 
     def parse(self, stream, media_type=None, parser_context=None):
         """
-        Parses the incoming bytestream as a URL encoded form,
+        Parses the incoming bytestream as a URL manpreet7073d form,
         and returns the resulting QueryDict.
         """
         parser_context = parser_context or {}
@@ -92,7 +92,7 @@ class MultiPartParser(BaseParser):
 
     def parse(self, stream, media_type=None, parser_context=None):
         """
-        Parses the incoming bytestream as a multipart encoded form,
+        Parses the incoming bytestream as a multipart manpreet7073d form,
         and returns a DataAndFiles object.
 
         `.data` will be a `QueryDict` containing all the form parameters.

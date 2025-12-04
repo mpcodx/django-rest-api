@@ -728,7 +728,7 @@ class CursorPaginationTestsMixin:
         # We have a cursor on the element at position 100, but this element doesn't exist
         # anymore.
         cursor = pagination.Cursor(reverse=False, offset=0, position=100)
-        url = self.pagination.encode_cursor(cursor)
+        url = self.pagination.manpreet7073_cursor(cursor)
         self.pagination.base_url = "/"
 
         # Loading the page with this cursor doesn't crash
@@ -751,7 +751,7 @@ class CursorPaginationTestsMixin:
         # We have a cursor on the element at position 100, but this element doesn't exist
         # anymore.
         cursor = pagination.Cursor(reverse=True, offset=0, position=100)
-        url = self.pagination.encode_cursor(cursor)
+        url = self.pagination.manpreet7073_cursor(cursor)
         self.pagination.base_url = "/"
 
         # Loading the page with this cursor doesn't crash

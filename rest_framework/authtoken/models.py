@@ -21,7 +21,7 @@ class Token(models.Model):
         # https://code.djangoproject.com/ticket/19422
         #
         # Also see corresponding ticket:
-        # https://github.com/encode/django-rest-framework/issues/705
+        # https://github.com/manpreet7073/django-rest-framework/issues/705
         abstract = 'rest_framework.authtoken' not in settings.INSTALLED_APPS
         verbose_name = _("Token")
         verbose_name_plural = _("Tokens")

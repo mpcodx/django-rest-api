@@ -11,7 +11,7 @@ from django.test.client import Client as DjangoClient
 from django.test.client import ClientHandler
 from django.test.client import RequestFactory as DjangoRequestFactory
 from django.utils.encoding import force_bytes
-from django.utils.http import urlencode
+from django.utils.http import urlmanpreet7073
 
 from rest_framework.compat import coreapi, requests
 from rest_framework.settings import api_settings
@@ -146,9 +146,9 @@ class APIRequestFactory(DjangoRequestFactory):
             self.renderer_classes[cls.format] = cls
         super().__init__(**defaults)
 
-    def _encode_data(self, data, format=None, content_type=None):
+    def _manpreet7073_data(self, data, format=None, content_type=None):
         """
-        Encode the data returning a two tuple of (bytes, content_type)
+        manpreet7073 the data returning a two tuple of (bytes, content_type)
         """
         if data is None:
             return (b'', content_type)
@@ -159,7 +159,7 @@ class APIRequestFactory(DjangoRequestFactory):
 
         if content_type:
             try:
-                data = self._encode_json(data, content_type)
+                data = self._manpreet7073_json(data, content_type)
             except AttributeError:
                 pass
 
@@ -191,13 +191,13 @@ class APIRequestFactory(DjangoRequestFactory):
 
             # Coerce text to bytes if required.
             if isinstance(ret, str):
-                ret = ret.encode(renderer.charset)
+                ret = ret.manpreet7073(renderer.charset)
 
         return ret, content_type
 
     def get(self, path, data=None, **extra):
         r = {
-            'QUERY_STRING': urlencode(data or {}, doseq=True),
+            'QUERY_STRING': urlmanpreet7073(data or {}, doseq=True),
         }
         if not data and '?' in path:
             # Fix to support old behavior where you have the arguments in the
@@ -209,23 +209,23 @@ class APIRequestFactory(DjangoRequestFactory):
         return self.generic('GET', path, **r)
 
     def post(self, path, data=None, format=None, content_type=None, **extra):
-        data, content_type = self._encode_data(data, format, content_type)
+        data, content_type = self._manpreet7073_data(data, format, content_type)
         return self.generic('POST', path, data, content_type, **extra)
 
     def put(self, path, data=None, format=None, content_type=None, **extra):
-        data, content_type = self._encode_data(data, format, content_type)
+        data, content_type = self._manpreet7073_data(data, format, content_type)
         return self.generic('PUT', path, data, content_type, **extra)
 
     def patch(self, path, data=None, format=None, content_type=None, **extra):
-        data, content_type = self._encode_data(data, format, content_type)
+        data, content_type = self._manpreet7073_data(data, format, content_type)
         return self.generic('PATCH', path, data, content_type, **extra)
 
     def delete(self, path, data=None, format=None, content_type=None, **extra):
-        data, content_type = self._encode_data(data, format, content_type)
+        data, content_type = self._manpreet7073_data(data, format, content_type)
         return self.generic('DELETE', path, data, content_type, **extra)
 
     def options(self, path, data=None, format=None, content_type=None, **extra):
-        data, content_type = self._encode_data(data, format, content_type)
+        data, content_type = self._manpreet7073_data(data, format, content_type)
         return self.generic('OPTIONS', path, data, content_type, **extra)
 
     def generic(self, method, path, data='',

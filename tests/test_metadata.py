@@ -39,7 +39,7 @@ class TestMetadata:
             ],
             'parses': [
                 'application/json',
-                'application/x-www-form-urlencoded',
+                'application/x-www-form-urlmanpreet7073d',
                 'multipart/form-data'
             ]
         }
@@ -103,7 +103,7 @@ class TestMetadata:
             ],
             'parses': [
                 'application/json',
-                'application/x-www-form-urlencoded',
+                'application/x-www-form-urlmanpreet7073d',
                 'multipart/form-data'
             ],
             'actions': {
@@ -373,7 +373,7 @@ class TestModelSerializerMetadata(TestCase):
             ],
             'parses': [
                 'application/json',
-                'application/x-www-form-urlencoded',
+                'application/x-www-form-urlmanpreet7073d',
                 'multipart/form-data'
             ],
             'actions': {

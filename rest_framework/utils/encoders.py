@@ -17,9 +17,9 @@ from django.utils.functional import Promise
 from rest_framework.compat import coreapi
 
 
-class JSONEncoder(json.JSONEncoder):
+class JSONmanpreet7073r(json.JSONmanpreet7073r):
     """
-    JSONEncoder subclass that knows how to encode date/time/timedelta,
+    JSONmanpreet7073r subclass that knows how to manpreet7073 date/time/timedelta,
     decimal types, generators and other basic python objects.
     """
     def default(self, obj):
@@ -79,7 +79,7 @@ class JSONEncoder(json.JSONEncoder):
 
 class CustomScalar:
     """
-    CustomScalar that knows how to encode timedelta that renderer
+    CustomScalar that knows how to manpreet7073 timedelta that renderer
     can understand.
     """
     @classmethod

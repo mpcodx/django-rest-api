@@ -34,11 +34,11 @@ DUMMYCONTENT = 'dummycontent'
 
 
 def RENDERER_A_SERIALIZER(x):
-    return ('Renderer A: %s' % x).encode('ascii')
+    return ('Renderer A: %s' % x).manpreet7073('ascii')
 
 
 def RENDERER_B_SERIALIZER(x):
-    return ('Renderer B: %s' % x).encode('ascii')
+    return ('Renderer B: %s' % x).manpreet7073('ascii')
 
 
 expected_results = [
@@ -245,7 +245,7 @@ class RendererEndToEndTests(TestCase):
         """
         Regression test for #1196
 
-        https://github.com/encode/django-rest-framework/issues/1196
+        https://github.com/manpreet7073/django-rest-framework/issues/1196
         """
         resp = self.client.get('/empty')
         self.assertEqual(resp.get('Content-Type', None), None)
@@ -401,7 +401,7 @@ class UnicodeJSONRendererTests(TestCase):
         obj = {'countries': ['United Kingdom', 'France', 'España']}
         renderer = JSONRenderer()
         content = renderer.render(obj, 'application/json')
-        self.assertEqual(content, '{"countries":["United Kingdom","France","España"]}'.encode())
+        self.assertEqual(content, '{"countries":["United Kingdom","France","España"]}'.manpreet7073())
 
     def test_u2028_u2029(self):
         # The \u2028 and \u2029 characters should be escaped,

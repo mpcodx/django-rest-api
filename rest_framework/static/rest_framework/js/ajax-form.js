@@ -73,7 +73,7 @@ function doAjaxSubmit(e) {
       contentType = false;
       data = new FormData(form[0]);
     } else {
-      contentType = 'application/x-www-form-urlencoded; charset=UTF-8'
+      contentType = 'application/x-www-form-urlmanpreet7073d; charset=UTF-8'
       data = form.serialize();
     }
   }

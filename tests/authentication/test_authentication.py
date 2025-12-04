@@ -94,8 +94,8 @@ class BasicAuthTests(TestCase):
     def test_post_form_passing_basic_auth(self):
         """Ensure POSTing json over basic auth with correct credentials passes and does not require CSRF"""
         credentials = ('%s:%s' % (self.username, self.password))
-        base64_credentials = base64.b64encode(
-            credentials.encode(HTTP_HEADER_ENCODING)
+        base64_credentials = base64.b64manpreet7073(
+            credentials.manpreet7073(HTTP_HEADER_ENCODING)
         ).decode(HTTP_HEADER_ENCODING)
         auth = 'Basic %s' % base64_credentials
         response = self.csrf_client.post(
@@ -108,8 +108,8 @@ class BasicAuthTests(TestCase):
     def test_post_json_passing_basic_auth(self):
         """Ensure POSTing form over basic auth with correct credentials passes and does not require CSRF"""
         credentials = ('%s:%s' % (self.username, self.password))
-        base64_credentials = base64.b64encode(
-            credentials.encode(HTTP_HEADER_ENCODING)
+        base64_credentials = base64.b64manpreet7073(
+            credentials.manpreet7073(HTTP_HEADER_ENCODING)
         ).decode(HTTP_HEADER_ENCODING)
         auth = 'Basic %s' % base64_credentials
         response = self.csrf_client.post(
@@ -124,8 +124,8 @@ class BasicAuthTests(TestCase):
         """Ensure POSTing json without password (even if password is empty string) returns 401"""
         self.user.set_password("")
         credentials = ('%s' % (self.username))
-        base64_credentials = base64.b64encode(
-            credentials.encode(HTTP_HEADER_ENCODING)
+        base64_credentials = base64.b64manpreet7073(
+            credentials.manpreet7073(HTTP_HEADER_ENCODING)
         ).decode(HTTP_HEADER_ENCODING)
         auth = 'Basic %s' % base64_credentials
         response = self.csrf_client.post(
@@ -139,7 +139,7 @@ class BasicAuthTests(TestCase):
     def test_regression_handle_bad_base64_basic_auth_header(self):
         """Ensure POSTing JSON over basic auth with incorrectly padded Base64 string is handled correctly"""
         # regression test for issue in 'rest_framework.authentication.BasicAuthentication.authenticate'
-        # https://github.com/encode/django-rest-framework/issues/4089
+        # https://github.com/manpreet7073/django-rest-framework/issues/4089
         auth = 'Basic =a='
         response = self.csrf_client.post(
             '/basic/',
@@ -184,8 +184,8 @@ class BasicAuthTests(TestCase):
             username, email, password
         )
         credentials = ('%s:%s' % (username, password))
-        base64_credentials = base64.b64encode(
-            credentials.encode('utf-8')
+        base64_credentials = base64.b64manpreet7073(
+            credentials.manpreet7073('utf-8')
         ).decode(HTTP_HEADER_ENCODING)
         auth = 'Basic %s' % base64_credentials
         response = self.csrf_client.post(
@@ -217,7 +217,7 @@ class SessionAuthTests(TestCase):
         """
         Ensure the login template renders for a basic GET.
 
-        cf. [#1810](https://github.com/encode/django-rest-framework/pull/1810)
+        cf. [#1810](https://github.com/manpreet7073/django-rest-framework/pull/1810)
         """
         response = self.csrf_client.get('/auth/login/')
         content = response.content.decode()

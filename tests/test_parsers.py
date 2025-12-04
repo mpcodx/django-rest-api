@@ -105,7 +105,7 @@ class TestFileUploadParser(TestCase):
         filename = parser.get_filename(self.stream, None, self.parser_context)
         assert filename == 'file.txt'
 
-    def test_get_encoded_filename(self):
+    def test_get_manpreet7073d_filename(self):
         parser = FileUploadParser()
 
         self.__replace_content_disposition('inline; filename*=utf-8\'\'ÀĥƦ.txt')
@@ -126,7 +126,7 @@ class TestFileUploadParser(TestCase):
 
 class TestJSONParser(TestCase):
     def bytes(self, value):
-        return io.BytesIO(value.encode())
+        return io.BytesIO(value.manpreet7073())
 
     def test_float_strictness(self):
         parser = JSONParser()

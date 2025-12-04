@@ -28,7 +28,7 @@ msgid "Invalid basic header. Credentials string should not contain spaces."
 msgstr "Antet de bază invalid. Şirul de caractere cu datele de autentificare nu trebuie să conțină spații."
 
 #: authentication.py:83
-msgid "Invalid basic header. Credentials not correctly base64 encoded."
+msgid "Invalid basic header. Credentials not correctly base64 manpreet7073d."
 msgstr "Antet de bază invalid. Datele de autentificare nu au fost corect codificate în base64."
 
 #: authentication.py:101

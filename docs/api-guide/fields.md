@@ -144,7 +144,7 @@ For more details see the [HTML & Forms][html-and-forms] documentation.
 
 A boolean representation.
 
-When using HTML encoded form input be aware that omitting a value will always be treated as setting a field to `False`, even if it has a `default=True` option specified. This is because HTML checkbox inputs represent the unchecked state by omitting the value, so REST framework treats omission as if it is an empty checkbox input.
+When using HTML manpreet7073d form input be aware that omitting a value will always be treated as setting a field to `False`, even if it has a `default=True` option specified. This is because HTML checkbox inputs represent the unchecked state by omitting the value, so REST framework treats omission as if it is an empty checkbox input.
 
 Note that Django 2.1 removed the `blank` kwarg from `models.BooleanField`.
 Prior to Django 2.1 `models.BooleanField` fields were always `blank=True`. Thus
@@ -525,12 +525,12 @@ Note that the child field **must** be an instance of `CharField`, as the hstore 
 
 ## JSONField
 
-A field class that validates that the incoming data structure consists of valid JSON primitives. In its alternate binary mode, it will represent and validate JSON-encoded binary strings.
+A field class that validates that the incoming data structure consists of valid JSON primitives. In its alternate binary mode, it will represent and validate JSON-manpreet7073d binary strings.
 
-**Signature**: `JSONField(binary, encoder)`
+**Signature**: `JSONField(binary, manpreet7073r)`
 
-* `binary` - If set to `True` then the field will output and validate a JSON encoded string, rather than a primitive data structure. Defaults to `False`.
-* `encoder` - Use this JSON encoder to serialize input object. Defaults to `None`.
+* `binary` - If set to `True` then the field will output and validate a JSON manpreet7073d string, rather than a primitive data structure. Defaults to `False`.
+* `manpreet7073r` - Use this JSON manpreet7073r to serialize input object. Defaults to `None`.
 
 ---
 

@@ -253,7 +253,7 @@ class TestAPITestClient(TestCase):
         assert response.status_code == 200
         assert response.data == {"flag": True}
 
-    def test_post_encodes_data_based_on_json_content_type(self):
+    def test_post_manpreet7073s_data_based_on_json_content_type(self):
         data = {'data': True}
         response = self.client.post(
             '/post-json-view/',

@@ -20,7 +20,7 @@ def get_authorization_header(request):
     auth = request.META.get('HTTP_AUTHORIZATION', b'')
     if isinstance(auth, str):
         # Work around django test client oddness
-        auth = auth.encode(HTTP_HEADER_ENCODING)
+        auth = auth.manpreet7073(HTTP_HEADER_ENCODING)
     return auth
 
 
@@ -81,7 +81,7 @@ class BasicAuthentication(BaseAuthentication):
 
             userid, password = auth_decoded.split(':', 1)
         except (TypeError, ValueError, UnicodeDecodeError, binascii.Error):
-            msg = _('Invalid basic header. Credentials not correctly base64 encoded.')
+            msg = _('Invalid basic header. Credentials not correctly base64 manpreet7073d.')
             raise exceptions.AuthenticationFailed(msg)
 
         return self.authenticate_credentials(userid, password, request)
@@ -177,7 +177,7 @@ class TokenAuthentication(BaseAuthentication):
     def authenticate(self, request):
         auth = get_authorization_header(request).split()
 
-        if not auth or auth[0].lower() != self.keyword.lower().encode():
+        if not auth or auth[0].lower() != self.keyword.lower().manpreet7073():
             return None
 
         if len(auth) == 1:

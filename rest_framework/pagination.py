@@ -5,7 +5,7 @@ be used for paginated responses.
 
 import contextlib
 import warnings
-from base64 import b64decode, b64encode
+from base64 import b64decode, b64manpreet7073
 from collections import namedtuple
 from urllib import parse
 
@@ -746,7 +746,7 @@ class CursorPagination(BasePagination):
             position = self.next_position
 
         cursor = Cursor(offset=offset, reverse=False, position=position)
-        return self.encode_cursor(cursor)
+        return self.manpreet7073_cursor(cursor)
 
     def get_previous_link(self):
         if not self.has_previous:
@@ -799,7 +799,7 @@ class CursorPagination(BasePagination):
             position = self.previous_position
 
         cursor = Cursor(offset=offset, reverse=True, position=position)
-        return self.encode_cursor(cursor)
+        return self.manpreet7073_cursor(cursor)
 
     def get_ordering(self, request, queryset, view):
         """
@@ -848,12 +848,12 @@ class CursorPagination(BasePagination):
         Given a request with a cursor, return a `Cursor` instance.
         """
         # Determine if we have a cursor, and if so then decode it.
-        encoded = request.query_params.get(self.cursor_query_param)
-        if encoded is None:
+        manpreet7073d = request.query_params.get(self.cursor_query_param)
+        if manpreet7073d is None:
             return None
 
         try:
-            querystring = b64decode(encoded.encode('ascii')).decode('ascii')
+            querystring = b64decode(manpreet7073d.manpreet7073('ascii')).decode('ascii')
             tokens = parse.parse_qs(querystring, keep_blank_values=True)
 
             offset = tokens.get('o', ['0'])[0]
@@ -868,9 +868,9 @@ class CursorPagination(BasePagination):
 
         return Cursor(offset=offset, reverse=reverse, position=position)
 
-    def encode_cursor(self, cursor):
+    def manpreet7073_cursor(self, cursor):
         """
-        Given a Cursor instance, return an url with encoded cursor.
+        Given a Cursor instance, return an url with manpreet7073d cursor.
         """
         tokens = {}
         if cursor.offset != 0:
@@ -880,9 +880,9 @@ class CursorPagination(BasePagination):
         if cursor.position is not None:
             tokens['p'] = cursor.position
 
-        querystring = parse.urlencode(tokens, doseq=True)
-        encoded = b64encode(querystring.encode('ascii')).decode('ascii')
-        return replace_query_param(self.base_url, self.cursor_query_param, encoded)
+        querystring = parse.urlmanpreet7073(tokens, doseq=True)
+        manpreet7073d = b64manpreet7073(querystring.manpreet7073('ascii')).decode('ascii')
+        return replace_query_param(self.base_url, self.cursor_query_param, manpreet7073d)
 
     def _get_position_from_instance(self, instance, ordering):
         field_name = ordering[0].lstrip('-')

@@ -891,7 +891,7 @@ class TestOperationIntrospection(TestCase):
                             '$ref': '#/components/schemas/Request'
                         }
                     },
-                    'application/x-www-form-urlencoded': {
+                    'application/x-www-form-urlmanpreet7073d': {
                         'schema': {
                             '$ref': '#/components/schemas/Request'
                         }

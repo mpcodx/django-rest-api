@@ -35,7 +35,7 @@ dependencies = [ "django>=4.2" ]
 urls.Changelog = "https://www.django-rest-framework.org/community/release-notes/"
 urls.Funding = "https://fund.django-rest-framework.org/topics/funding/"
 urls.Homepage = "https://www.django-rest-framework.org"
-urls.Source = "https://github.com/encode/django-rest-framework"
+urls.Source = "https://github.com/manpreet7073/django-rest-framework"
 
 [tool.setuptools]
 

@@ -42,10 +42,10 @@ def get_schema():
                 'multipart-body': coreapi.Link('/example/', action='post', encoding='multipart/form-data', fields=[
                     coreapi.Field(name='example', location='body')
                 ]),
-                'urlencoded': coreapi.Link('/example/', action='post', encoding='application/x-www-form-urlencoded', fields=[
+                'urlmanpreet7073d': coreapi.Link('/example/', action='post', encoding='application/x-www-form-urlmanpreet7073d', fields=[
                     coreapi.Field(name='example')
                 ]),
-                'urlencoded-body': coreapi.Link('/example/', action='post', encoding='application/x-www-form-urlencoded', fields=[
+                'urlmanpreet7073d-body': coreapi.Link('/example/', action='post', encoding='application/x-www-form-urlmanpreet7073d', fields=[
                     coreapi.Field(name='example', location='body')
                 ]),
                 'raw_upload': coreapi.Link('/upload/', action='post', encoding='application/octet-stream', fields=[
@@ -358,41 +358,41 @@ class APIClientTests(APITestCase):
         }
         assert data == expected
 
-    # URLencoded
+    # URLmanpreet7073d
 
-    def test_urlencoded_encoding(self):
+    def test_urlmanpreet7073d_encoding(self):
         client = CoreAPIClient()
         schema = client.get('http://api.example.com/')
-        data = client.action(schema, ['encoding', 'urlencoded'], params={'example': 123})
+        data = client.action(schema, ['encoding', 'urlmanpreet7073d'], params={'example': 123})
         expected = {
             'method': 'POST',
-            'content_type': 'application/x-www-form-urlencoded',
+            'content_type': 'application/x-www-form-urlmanpreet7073d',
             'query_params': {},
             'data': {'example': '123'},
             'files': {}
         }
         assert data == expected
 
-    def test_urlencoded_encoding_multiple_values(self):
+    def test_urlmanpreet7073d_encoding_multiple_values(self):
         client = CoreAPIClient()
         schema = client.get('http://api.example.com/')
-        data = client.action(schema, ['encoding', 'urlencoded'], params={'example': [1, 2, 3]})
+        data = client.action(schema, ['encoding', 'urlmanpreet7073d'], params={'example': [1, 2, 3]})
         expected = {
             'method': 'POST',
-            'content_type': 'application/x-www-form-urlencoded',
+            'content_type': 'application/x-www-form-urlmanpreet7073d',
             'query_params': {},
             'data': {'example': ['1', '2', '3']},
             'files': {}
         }
         assert data == expected
 
-    def test_urlencoded_encoding_in_body(self):
+    def test_urlmanpreet7073d_encoding_in_body(self):
         client = CoreAPIClient()
         schema = client.get('http://api.example.com/')
-        data = client.action(schema, ['encoding', 'urlencoded-body'], params={'example': {'foo': 123, 'bar': True}})
+        data = client.action(schema, ['encoding', 'urlmanpreet7073d-body'], params={'example': {'foo': 123, 'bar': True}})
         expected = {
             'method': 'POST',
-            'content_type': 'application/x-www-form-urlencoded',
+            'content_type': 'application/x-www-form-urlmanpreet7073d',
             'query_params': {},
             'data': {'foo': '123', 'bar': 'true'},
             'files': {}

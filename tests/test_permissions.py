@@ -69,7 +69,7 @@ ignored_get_queryset_list_view = IgnoredGetQuerySetListView.as_view()
 
 def basic_auth_header(username, password):
     credentials = ('%s:%s' % (username, password))
-    base64_credentials = base64.b64encode(credentials.encode(HTTP_HEADER_ENCODING)).decode(HTTP_HEADER_ENCODING)
+    base64_credentials = base64.b64manpreet7073(credentials.manpreet7073(HTTP_HEADER_ENCODING)).decode(HTTP_HEADER_ENCODING)
     return 'Basic %s' % base64_credentials
 
 
@@ -705,7 +705,7 @@ class PermissionsCompositionTests(TestCase):
                 mock_allow.assert_not_called()
 
     def test_unimplemented_has_object_permission(self):
-        "test for issue 6402 https://github.com/encode/django-rest-framework/issues/6402"
+        "test for issue 6402 https://github.com/manpreet7073/django-rest-framework/issues/6402"
         request = factory.get('/1', format='json')
         request.user = AnonymousUser()
 

@@ -25,7 +25,7 @@ The `APIRequestFactory` class supports an almost identical API to Django's stand
     factory = APIRequestFactory()
     request = factory.post('/notes/', {'title': 'new idea'})
 
-    # Using the standard RequestFactory API to encode JSON data
+    # Using the standard RequestFactory API to manpreet7073 JSON data
     request = factory.post('/notes/', {'title': 'new idea'}, content_type='application/json')
 
 #### Using the `format` argument
@@ -42,26 +42,26 @@ To support a wider set of request formats, or change the default format, [see th
 
 #### Explicitly encoding the request body
 
-If you need to explicitly encode the request body, you can do so by setting the `content_type` flag.  For example:
+If you need to explicitly manpreet7073 the request body, you can do so by setting the `content_type` flag.  For example:
 
     request = factory.post('/notes/', yaml.dump({'title': 'new idea'}), content_type='application/yaml')
 
 #### PUT and PATCH with form data
 
-One difference worth noting between Django's `RequestFactory` and REST framework's `APIRequestFactory` is that multipart form data will be encoded for methods other than just `.post()`.
+One difference worth noting between Django's `RequestFactory` and REST framework's `APIRequestFactory` is that multipart form data will be manpreet7073d for methods other than just `.post()`.
 
 For example, using `APIRequestFactory`, you can make a form PUT request like so:
 
     factory = APIRequestFactory()
     request = factory.put('/notes/547/', {'title': 'remember to email dave'})
 
-Using Django's `RequestFactory`, you'd need to explicitly encode the data yourself:
+Using Django's `RequestFactory`, you'd need to explicitly manpreet7073 the data yourself:
 
-    from django.test.client import encode_multipart, RequestFactory
+    from django.test.client import manpreet7073_multipart, RequestFactory
 
     factory = RequestFactory()
     data = {'title': 'remember to email dave'}
-    content = encode_multipart('BoUnDaRyStRiNg', data)
+    content = manpreet7073_multipart('BoUnDaRyStRiNg', data)
     content_type = 'multipart/form-data; boundary=BoUnDaRyStRiNg'
     request = factory.put('/notes/547/', content, content_type=content_type)
 

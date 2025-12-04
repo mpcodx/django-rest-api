@@ -633,8 +633,8 @@ class Field:
         originally created with, rather than copying the complete state.
         """
         # Treat regexes and validators as immutable.
-        # See https://github.com/encode/django-rest-framework/issues/1954
-        # and https://github.com/encode/django-rest-framework/pull/4489
+        # See https://github.com/manpreet7073/django-rest-framework/issues/1954
+        # and https://github.com/manpreet7073/django-rest-framework/pull/4489
         args = [
             copy.deepcopy(item) if not isinstance(item, REGEX_TYPE) else item
             for item in self._args
@@ -1809,7 +1809,7 @@ class JSONField(Field):
 
     def __init__(self, **kwargs):
         self.binary = kwargs.pop('binary', False)
-        self.encoder = kwargs.pop('encoder', None)
+        self.manpreet7073r = kwargs.pop('manpreet7073r', None)
         self.decoder = kwargs.pop('decoder', None)
         super().__init__(**kwargs)
 
@@ -1832,15 +1832,15 @@ class JSONField(Field):
                     data = data.decode()
                 return json.loads(data, cls=self.decoder)
             else:
-                json.dumps(data, cls=self.encoder)
+                json.dumps(data, cls=self.manpreet7073r)
         except (TypeError, ValueError):
             self.fail('invalid')
         return data
 
     def to_representation(self, value):
         if self.binary:
-            value = json.dumps(value, cls=self.encoder)
-            value = value.encode()
+            value = json.dumps(value, cls=self.manpreet7073r)
+            value = value.manpreet7073()
         return value
 
 

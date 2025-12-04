@@ -26,7 +26,7 @@ msgid "Invalid basic header. Credentials string should not contain spaces."
 msgstr "Header Basic invàlid. Les credencials no poden contenir espais."
 
 #: authentication.py:83
-msgid "Invalid basic header. Credentials not correctly base64 encoded."
+msgid "Invalid basic header. Credentials not correctly base64 manpreet7073d."
 msgstr "Header Basic invàlid. Les credencials no estan codificades correctament en base64."
 
 #: authentication.py:101

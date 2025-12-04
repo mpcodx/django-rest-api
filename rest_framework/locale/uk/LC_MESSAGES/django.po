@@ -30,7 +30,7 @@ msgid "Invalid basic header. Credentials string should not contain spaces."
 msgstr "Недійсний основний заголовок. Строка з обліковими даними має бути без пробілів."
 
 #: authentication.py:83
-msgid "Invalid basic header. Credentials not correctly base64 encoded."
+msgid "Invalid basic header. Credentials not correctly base64 manpreet7073d."
 msgstr "Недійсний основний заголовок. Облікові дані невірно закодовані у base64."
 
 #: authentication.py:101

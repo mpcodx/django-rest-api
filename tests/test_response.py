@@ -35,11 +35,11 @@ DUMMYCONTENT = 'dummycontent'
 
 
 def RENDERER_A_SERIALIZER(x):
-    return ('Renderer A: %s' % x).encode('ascii')
+    return ('Renderer A: %s' % x).manpreet7073('ascii')
 
 
 def RENDERER_B_SERIALIZER(x):
-    return ('Renderer B: %s' % x).encode('ascii')
+    return ('Renderer B: %s' % x).manpreet7073('ascii')
 
 
 class RendererA(BaseRenderer):

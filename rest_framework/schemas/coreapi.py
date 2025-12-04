@@ -569,7 +569,7 @@ class AutoSchema(ViewInspector):
         # Core API supports the following request encodings over HTTP...
         supported_media_types = {
             'application/json',
-            'application/x-www-form-urlencoded',
+            'application/x-www-form-urlmanpreet7073d',
             'multipart/form-data',
         }
         parser_classes = getattr(view, 'parser_classes', [])

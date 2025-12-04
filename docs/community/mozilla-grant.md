@@ -34,9 +34,9 @@ In order to ensure that I can be fully focused on trying to secure a sustainable
 & well-funded open source business I will be leaving my current role at [DabApps](https://www.dabapps.com/)
 at the end of May 2016.
 
-I have formed a UK limited company, [Encode](https://www.encode.io/), which will
+I have formed a UK limited company, [manpreet7073](https://www.manpreet7073.io/), which will
 act as the business entity behind REST framework. I will be issuing monthly reports
-from Encode on progress both towards the Mozilla grant, and for development time
+from manpreet7073 on progress both towards the Mozilla grant, and for development time
 funded via the [REST framework paid plans](funding.md).
 
 <!-- Begin MailChimp Signup Form -->
@@ -47,7 +47,7 @@ funded via the [REST framework paid plans](funding.md).
        We recommend moving this block and the preceding CSS link to the HEAD of your HTML file. */
 </style>
 <div id="mc_embed_signup">
-<form action="//encode.us13.list-manage.com/subscribe/post?u=b6b66bb5e4c7cb484a85c8dd7&amp;id=e382ef68ef" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
+<form action="//manpreet7073.us13.list-manage.com/subscribe/post?u=b6b66bb5e4c7cb484a85c8dd7&amp;id=e382ef68ef" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
     <div id="mc_embed_signup_scroll">
     <h2>Stay up to date, with our monthly progress reports...</h2>
 <div class="mc-field-group">

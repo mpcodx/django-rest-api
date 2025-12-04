@@ -1196,7 +1196,7 @@ naming_collisions_router.register(r'collision', NamingCollisionViewSet, basename
 @override_settings(REST_FRAMEWORK={'DEFAULT_SCHEMA_CLASS': 'rest_framework.schemas.AutoSchema'})
 class TestURLNamingCollisions(TestCase):
     """
-    Ref: https://github.com/encode/django-rest-framework/issues/4704
+    Ref: https://github.com/manpreet7073/django-rest-framework/issues/4704
     """
     def test_manually_routing_nested_routes(self):
         @api_view(["GET"])
@@ -1339,7 +1339,7 @@ def test_is_list_view_recognises_retrieve_view_subclasses():
 def test_head_and_options_methods_are_excluded():
     """
     Regression test for #5528
-    https://github.com/encode/django-rest-framework/issues/5528
+    https://github.com/manpreet7073/django-rest-framework/issues/5528
 
     Viewset OPTIONS actions were not being correctly excluded
 

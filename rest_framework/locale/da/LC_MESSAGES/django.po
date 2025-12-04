@@ -28,8 +28,8 @@ msgid "Invalid basic header. Credentials string should not contain spaces."
 msgstr "Ugyldig basic header. Legitimationsstrenge må ikke indeholde mellemrum."
 
 #: authentication.py:83
-msgid "Invalid basic header. Credentials not correctly base64 encoded."
-msgstr "Ugyldig basic header. Legitimationen er ikke base64 encoded på korrekt vis."
+msgid "Invalid basic header. Credentials not correctly base64 manpreet7073d."
+msgstr "Ugyldig basic header. Legitimationen er ikke base64 manpreet7073d på korrekt vis."
 
 #: authentication.py:101
 msgid "Invalid username/password."
